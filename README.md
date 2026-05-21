@@ -3,22 +3,39 @@
         width="100%" />
 </div>
 
-## 👋 你好，我是XXX ！
-**个人定位**
+## 👋 你好，我是 NorthernDeerherd！
 
-邮箱: [XXX.com](mailto:XXXX.com) &nbsp;&nbsp;|&nbsp;&nbsp; 
+**个人定位：计算机技术硕士 / 数据挖掘方向 / 后端开发学习者**
+
+邮箱: [49731333@qq.com](mailto:49731333@qq.com) &nbsp;&nbsp;|&nbsp;&nbsp;
 
 <p align="left">
-    <img src="https://img.shields.io/badge/SwiftUI-d91c25?style=flat-square&logo=swift&logoColor=white" />
-    <img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white" />
     <img src="https://img.shields.io/badge/Python-d91c25?style=flat-square&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" />
-    <img src="https://img.shields.io/badge/Git-d91c25?style=flat-square&logo=git&logoColor=white" />
-    <img src="https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=white" />
-    <img src="https://img.shields.io/badge/Node.js-d91c25?style=flat-square&logo=node.js&logoColor=white" />
+    <img src="https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=white" />
+    <img src="https://img.shields.io/badge/MySQL-d91c25?style=flat-square&logo=mysql&logoColor=white" />
+    <img src="https://img.shields.io/badge/Redis-000000?style=flat-square&logo=redis&logoColor=white" />
+    <img src="https://img.shields.io/badge/Kafka-d91c25?style=flat-square&logo=apachekafka&logoColor=white" />
+    <img src="https://img.shields.io/badge/Elasticsearch-000000?style=flat-square&logo=elasticsearch&logoColor=white" />
 </p>
 
 ## 👨‍💻 关于我 
 
-这里可以写一段简短的自我介绍，比如你正在学习什么，或者你在寻找什么样的合作机会。
+#### 教育经历  
 
+**吉林大学**，计算机技术硕士  
+• 研究方向：数据挖掘。  
+• 主要关注数据挖掘、时空数据建模、深度学习、缺失数据插补与智能计算等相关方向。  
+
+**河海大学**，软件工程本科  
+• 系统学习了软件工程、数据库系统、操作系统、计算机网络、算法设计与分析、Web 开发等计算机专业核心课程。  
+• 具备良好的编程能力、工程实践能力和系统开发能力。  
+
+#### 研究兴趣  
+
+数据挖掘、时空数据建模、深度学习、缺失数据插补、智能计算。
+
+#### 技术能力  
+
+除科研工作外，我也具备一定的后端开发能力，熟悉后端系统开发的基本流程，了解服务端接口设计、业务逻辑实现、数据库设计与常见中间件使用。
+
+同时，我也关注智能体系统设计，包括大语言模型应用、工具调用、任务规划、多智能体协作和自动化工作流构建等方向，希望将人工智能方法与实际系统开发相结合，构建更加智能、高效的应用系统。
